@@ -1,0 +1,17 @@
+euribor_band,dimension,segment,records,subscriptions,subscription_rate_pct
+2% or higher,age_60_segment,60+,173,10,5.7803
+2% or higher,age_60_segment,Under 60,27517,1329,4.8297
+Below 2%,age_60_segment,60+,1020,462,45.2941
+Below 2%,age_60_segment,Under 60,12478,2839,22.752
+2% or higher,poutcome,failure,699,24,3.4335
+2% or higher,poutcome,nonexistent,26956,1312,4.8672
+2% or higher,poutcome,success,35,3,8.5714
+Below 2%,poutcome,failure,3553,581,16.3524
+Below 2%,poutcome,nonexistent,8607,1829,21.2501
+Below 2%,poutcome,success,1338,891,66.5919
+2% or higher,housing,no,13053,643,4.9261
+2% or higher,housing,unknown,671,22,3.2787
+2% or higher,housing,yes,13966,674,4.826
+Below 2%,housing,no,5569,1383,24.8339
+Below 2%,housing,unknown,319,85,26.6458
+Below 2%,housing,yes,7610,1833,24.0867
