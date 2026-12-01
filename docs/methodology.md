@@ -47,6 +47,6 @@ Exploratory comparisons split `euribor3m` at 2%. The threshold is a transparent 
 
 ## AI-assisted analysis and verification
 
-The project used ChatGPT Data to propose comparisons, investigate subgroup patterns and help communicate findings. Recalculated source counts and rates are included in the `evidence/` CSVs; SQL queries and Power BI measures allow independent spot checks. The project does not claim production-grade data engineering, machine learning, model training or Python development.
+The project used ChatGPT Data to propose comparisons, investigate subgroup patterns and help communicate findings. Recalculated source counts and rates are included in the `evidence/` CSVs. Power BI measures allow independent spot checks using Power BI. The project does not claim production-grade data engineering, machine learning, model training or Python development.
 
 For all cited percentages: `100 × subscriptions / records`. This is calculated *after* applying filters, and group percentages are not averaged to obtain totals.
