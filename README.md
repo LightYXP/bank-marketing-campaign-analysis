@@ -1,6 +1,6 @@
 # Bank Marketing Campaign & Customer Response Analysis
 
-**Power BI • DAX • Power Query • SQL (verification) • AI-assisted data analysis**
+**Power BI • DAX • Power Query • AI-assisted data analysis**
 
 An end-to-end **descriptive business analytics portfolio project** investigating customer responses to historical Portuguese bank telephone campaigns. It combines a two-page interactive Power BI dashboard with independent data-quality checks, subgroup comparisons, and evidence-based recommendations.
 
@@ -92,9 +92,8 @@ The full calculations, subgroup counts, interpretations and caveats are in **[AI
 | **Power BI Desktop** | Two-page dashboard, filter interactions and KPI visualizations |
 | **Power Query** | Review CSV structure and inferred column types |
 | **DAX** | Dynamic counts, subscription rates and age-group calculations |
-| **SQL / BigQuery Standard SQL** | Documented, reproducible data-quality and KPI validation queries |
 | **ChatGPT Data** | AI-assisted exploratory questions, cross-segment investigation and narrative synthesis |
-| **Independent validation** | Cross-check AI-generated findings against the supplied CSV and Power BI's measure definitions |
+| **Result verification** | Compared AI-assisted findings with original CSV totals and Power BI measures |
 
 **AI methodology:** AI assisted with hypothesis generation, subgroup analysis and interpretation; reported numeric claims were recalculated from the source dataset. This is explicitly **AI-assisted analytics**, not a custom-trained AI model, machine-learning project or automated prediction system.
 
@@ -108,7 +107,7 @@ The full calculations, subgroup counts, interpretations and caveats are in **[AI
 - `month`/`day_of_week` do not provide complete date or year for exact chronological trend reporting.
 - Response percentages are **not** revenue, ROI or unique-person conversion metrics.
 
-See [Methodology and limitations](docs/methodology.md), [validation SQL](sql/data-quality-and-kpi-checks.sql) and [segment-rate evidence](evidence/segment-subscription-rates.csv).
+See [Methodology and limitations](docs/methodology.md) and the [supporting segment evidence](evidence/segment-subscription-rates.csv).
 
 ## Repository structure
 
@@ -122,8 +121,6 @@ bank-marketing-campaign-analysis/
 ├── screenshots/
 │   ├── campaign-overview.png
 │   └── customer-response-insights.png
-├── sql/
-│   └── data-quality-and-kpi-checks.sql
 ├── evidence/
 │   ├── segment-subscription-rates.csv
 │   └── euribor-stratified-rates.csv
@@ -139,7 +136,7 @@ bank-marketing-campaign-analysis/
 2. Check the unfiltered overview KPIs: **41,188**, **4,640**, **36,548**, **11.27%**.
 3. Use the Education/Marital slicers to confirm that cards and charts respond and restore to the full totals when cleared.
 4. If Power BI requests a data-source refresh, choose **Transform data → Data source settings** and point the CSV query to your downloaded copy of `data/bank-additional-full.csv` (delimiter **semicolon**).
-5. Reproduce the deeper checks using [the DAX Matrix steps](docs/ai-assisted-business-insights.md#verify-the-deeper-findings-in-power-bi-no-python) or load the CSV into BigQuery and run the [SQL](sql/data-quality-and-kpi-checks.sql) after replacing its placeholder table path.
+5. Reproduce the deeper checks using [the Power BI Matrix steps](docs/ai-assisted-business-insights.md#verify-the-deeper-findings-in-power-bi-no-python).
 6. Confirm that any resulting subgroup percentages are based on their own record counts; do not average individual percentages across groups.
 
 ## References and attribution
